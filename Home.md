@@ -1,5 +1,5 @@
 _Chime_ is time scheduler verticle which works on [Vert.x](http://vertx.io/) event bus and provides:  
-* scheduling with _cron-style_, _interval_ or _union_ timers:  
+* scheduling with _cron-style_, _interval_, _union_ or _custom_ timers:  
 	* at a certain time of day (to the second)  
 	* on certain days of the week, month or year  
 	* with a given time interval  
