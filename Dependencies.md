@@ -1,0 +1,19 @@
+
+* __Chime 0.1.0:__
+	* ceylon.language 1.2.0
+	* ceylon.time 1.2.0
+	* io.vertx.ceylon.core 3.2.1
+* __Chime 0.1.1:__
+	* ceylon.language 1.2.2
+	* ceylon.time 1.2.2
+	* io.vertx.ceylon.core 3.2.2
+* __Chime 0.2.0:__
+	* ceylon.language 1.3.2
+	* ceylon.time 1.3.2
+	* ceylon.json 1.3.0
+	* io.vertx.ceylon.core 3.4.1
+* __Chime 0.2.1:__
+	* ceylon.language 1.3.2
+	* ceylon.time 1.3.2
+	* ceylon.json 1.3.0
+	* io.vertx.ceylon.core 3.4.1
