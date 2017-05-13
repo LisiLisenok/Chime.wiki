@@ -1,4 +1,4 @@
-[[Briefly|Home]]  
+[[Chime briefly|Home]]  
 [[Dependencies|Dependencies]]  
 
 [[Messages|Messages]]
